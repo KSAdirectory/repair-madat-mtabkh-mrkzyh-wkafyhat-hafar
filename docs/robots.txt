@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/repair-madat-mtabkh-mrkzyh-wkafyhat-hafar/sitemap.xml
